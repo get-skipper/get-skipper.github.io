@@ -374,6 +374,26 @@
           </a>
         </div>
 
+        <!-- Ruby -->
+        <div class="card">
+          <div class="card-header">
+            <span class="card-title">skipper-ruby</span>
+            <span class="badge badge-rb">Ruby</span>
+          </div>
+          <p class="card-desc">
+            Skipper for Ruby projects, with adapters for RSpec and Minitest.
+          </p>
+          <p class="card-frameworks-label">Supported frameworks</p>
+          <div class="card-frameworks">
+            <span class="badge badge-fw">RSpec</span>
+            <span class="badge badge-fw">Minitest</span>
+          </div>
+          <a class="card-link" href="https://github.com/get-skipper/skipper-ruby" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            View on GitHub
+          </a>
+        </div>
+
       </div>
     </div>
   </section>
@@ -409,6 +429,7 @@
                 <button class="gs-tab" data-gs-tab="java" role="tab">Java</button>
                 <button class="gs-tab" data-gs-tab="rust" role="tab">Rust</button>
                 <button class="gs-tab" data-gs-tab="elixir" role="tab">Elixir</button>
+                <button class="gs-tab" data-gs-tab="ruby" role="tab">Ruby</button>
               </div>
 
               <div class="gs-panel is-active" data-gs-panel="js">
@@ -516,6 +537,13 @@
                 </div>
               </div>
 
+              <div class="gs-panel" data-gs-panel="ruby">
+                <p class="gs-panel-hint">Add the gem to your <code>Gemfile</code> (RSpec and Minitest):</p>
+                <div class="gs-cmd-list">
+                  <div class="gs-cmd"><span class="gs-cmd-label">RSpec / Minitest</span><pre><code>bundle add get-skipper --group test</code></pre></div>
+                </div>
+              </div>
+
             </div>
           </div>
         </li>
@@ -566,6 +594,7 @@
           <button class="gs-tab" data-gs-tab="clio-java" role="tab">JUnit 5</button>
           <button class="gs-tab" data-gs-tab="clio-rust" role="tab">cargo test</button>
           <button class="gs-tab" data-gs-tab="clio-elixir" role="tab">ExUnit</button>
+          <button class="gs-tab" data-gs-tab="clio-ruby" role="tab">RSpec</button>
         </div>
 
         <div class="gs-panel is-active" data-gs-panel="clio-jest">
@@ -702,6 +731,21 @@ test sign_in_with_google ... <span class="t-pass">ok</span>
 
 <span class="t-muted">Finished in 0.05 seconds</span>
 <span class="t-pass">1 feature, 3 tests, 0 failures</span><span class="t-muted">, </span><span class="t-skip">2 skipped</span></pre>
+          </div>
+        </div>
+
+        <div class="gs-panel" data-gs-panel="clio-ruby">
+          <div class="terminal">
+            <div class="terminal-bar"><span></span><span></span><span></span></div>
+            <pre><span class="t-muted">$ bundle exec rspec</span>
+
+<span class="t-muted">Checkout</span>
+  <span class="t-pass">adds item to cart</span>
+  <span class="t-skip">processes payment (PENDING)</span> <span class="t-skipper">[skipper]</span> <span class="t-muted">Test disabled until 2025-12-31</span>
+  <span class="t-pass">applies discount code</span>
+
+<span class="t-muted">Finished in 0.05 seconds</span>
+<span class="t-pass">3 examples, 0 failures</span><span class="t-muted">, </span><span class="t-skip">1 pending</span></pre>
           </div>
         </div>
 
