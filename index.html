@@ -320,6 +320,8 @@
           <p class="card-frameworks-label">Supported frameworks</p>
           <div class="card-frameworks">
             <span class="badge badge-fw">JUnit 5</span>
+            <span class="badge badge-fw">JUnit 4</span>
+            <span class="badge badge-fw">Android</span>
             <span class="badge badge-fw">TestNG</span>
             <span class="badge badge-fw">Cucumber</span>
             <span class="badge badge-fw">Playwright</span>
@@ -394,6 +396,27 @@
           </a>
         </div>
 
+        <!-- Swift -->
+        <div class="card">
+          <div class="card-header">
+            <span class="card-title">skipper-swift</span>
+            <span class="badge badge-swift">Swift</span>
+          </div>
+          <p class="card-desc">
+            Skipper for Swift and iOS projects, with adapters for XCTest, XCUITest and Swift Testing.
+          </p>
+          <p class="card-frameworks-label">Supported frameworks</p>
+          <div class="card-frameworks">
+            <span class="badge badge-fw">XCTest</span>
+            <span class="badge badge-fw">XCUITest</span>
+            <span class="badge badge-fw">Swift Testing</span>
+          </div>
+          <a class="card-link" href="https://github.com/get-skipper/skipper-swift" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            View on GitHub
+          </a>
+        </div>
+
       </div>
     </div>
   </section>
@@ -430,6 +453,7 @@
                 <button class="gs-tab" data-gs-tab="rust" role="tab">Rust</button>
                 <button class="gs-tab" data-gs-tab="elixir" role="tab">Elixir</button>
                 <button class="gs-tab" data-gs-tab="ruby" role="tab">Ruby</button>
+                <button class="gs-tab" data-gs-tab="swift" role="tab">Swift</button>
               </div>
 
               <div class="gs-panel is-active" data-gs-panel="js">
@@ -491,6 +515,17 @@
 &lt;/dependency&gt;</code></pre>
                   </div>
                   <div class="gs-cmd">
+                    <span class="gs-cmd-label">JUnit 4</span>
+                    <pre><code>&lt;dependency&gt;
+  &lt;groupId&gt;io.getskipper&lt;/groupId&gt;
+  &lt;artifactId&gt;skipper-junit4&lt;/artifactId&gt;
+  &lt;version&gt;1.5.0&lt;/version&gt;
+  &lt;scope&gt;test&lt;/scope&gt;
+&lt;/dependency&gt;</code></pre>
+                  </div>
+                  <div class="gs-cmd"><span class="gs-cmd-label">Android unit tests</span><pre><code>testImplementation("io.getskipper:skipper-junit4:1.5.0")</code></pre></div>
+                  <div class="gs-cmd"><span class="gs-cmd-label">Android instrumented</span><pre><code>androidTestImplementation("io.getskipper:skipper-android:1.5.0")</code></pre></div>
+                  <div class="gs-cmd">
                     <span class="gs-cmd-label">TestNG</span>
                     <pre><code>&lt;dependency&gt;
   &lt;groupId&gt;io.getskipper&lt;/groupId&gt;
@@ -535,6 +570,11 @@
                   <div class="gs-cmd"><span class="gs-cmd-label">ExUnit / Wallaby / Hound</span><pre><code>{:skipper_ex_unit, "~&gt; 1.0", only: :test}</code></pre></div>
                   <div class="gs-cmd"><span class="gs-cmd-label">ESpec</span><pre><code>{:skipper_espec, "~&gt; 1.0", only: :test}</code></pre></div>
                 </div>
+              </div>
+
+              <div class="gs-panel" data-gs-panel="swift">
+                <p class="gs-panel-hint">Add the package to <code>Package.swift</code>, then <code>SkipperXCTest</code> or <code>SkipperTesting</code> to your test target:</p>
+                <pre><code>.package(url: "https://github.com/get-skipper/skipper-swift", from: "1.0.0")</code></pre>
               </div>
 
               <div class="gs-panel" data-gs-panel="ruby">
